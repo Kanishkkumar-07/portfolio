@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #faf9f6;
+  --bg-elevated: #f3f1ec;
+  --surface: #ffffff;
+  --surface-hover: #f7f6f2;
+  --ink: #111315;
+  --ink-secondary: #374151;
+  --ink-muted: #5a6270;
+  --border: rgba(17, 19, 21, 0.09);
+  --border-strong: rgba(17, 19, 21, 0.17);
+  --accent: #0f766e;
+  --accent-hover: #0d625b;
+  --accent-soft: rgba(15, 118, 110, 0.08);
+  --accent-border: rgba(15, 118, 110, 0.28);
+  --header-bg: rgba(250, 249, 246, 0.82);
+  --shadow-card: 0 1px 2px rgba(17, 19, 21, 0.04), 0 8px 24px -12px rgba(17, 19, 21, 0.06);
+  --shadow-card-hover: 0 2px 6px rgba(17, 19, 21, 0.05), 0 16px 36px -14px rgba(17, 19, 21, 0.11);
+}
+
+.dark {
+  --bg: #0a0c0f;
+  --bg-elevated: #101318;
+  --surface: #12161c;
+  --surface-hover: #171c24;
+  --ink: #f2f4f7;
+  --ink-secondary: #d0d5dd;
+  --ink-muted: #98a2b3;
+  --border: rgba(242, 244, 247, 0.09);
+  --border-strong: rgba(242, 244, 247, 0.18);
+  --accent: #2dd4bf;
+  --accent-hover: #5eead4;
+  --accent-soft: rgba(45, 212, 191, 0.09);
+  --accent-border: rgba(45, 212, 191, 0.3);
+  --header-bg: rgba(10, 12, 15, 0.82);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 30px -16px rgba(0, 0, 0, 0.55);
+  --shadow-card-hover: 0 2px 8px rgba(0, 0, 0, 0.35), 0 18px 40px -14px rgba(0, 0, 0, 0.65);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+::selection {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Subtle dot/grid background texture for editorial depth */
+.bg-subtle-grid {
+  background-image: radial-gradient(var(--border-strong) 0.75px, transparent 0.75px);
+  background-size: 28px 28px;
+}
+
+/* Classy surface card with subtle rounded corners */
+.card-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  transition:
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.28s ease,
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-surface:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Refined focus ring for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Skip link for keyboard users */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.65rem;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transform: translateY(-200%);
+  transition: transform 0.2s ease;
+}
+
+.dark .skip-link {
+  color: #06211e;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
