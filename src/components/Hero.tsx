@@ -133,14 +133,6 @@ export function Hero() {
             </div>
             <div className="border-b border-[var(--border)] pb-3.5">
               <dt className="font-mono text-[11px] text-[var(--ink-muted)] uppercase">
-                Academic Standing
-              </dt>
-              <dd className="mt-1 font-serif text-2xl font-medium text-[var(--ink)]">
-                8.41 <span className="font-sans text-sm text-[var(--ink-muted)]">/ 10 CGPA</span>
-              </dd>
-            </div>
-            <div className="border-b border-[var(--border)] pb-3.5">
-              <dt className="font-mono text-[11px] text-[var(--ink-muted)] uppercase">
                 Recent Experience
               </dt>
               <dd className="mt-1 text-sm font-medium text-[var(--ink)]">

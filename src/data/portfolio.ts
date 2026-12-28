@@ -67,7 +67,7 @@ export const portfolio = {
     monogram: "KK",
     headline: "Software Engineer building web backends, AI/RAG systems, and cloud services on GCP.",
     intro:
-      "Final-year Computer Science Engineering undergraduate at VIT Chennai (CGPA 8.41/10) with internship experience shipping containerised RAG pipelines on GCP and cross-platform React Native applications.",
+      "Final-year Computer Science Engineering undergraduate at VIT Chennai with internship experience shipping containerised RAG pipelines on GCP and cross-platform React Native applications.",
     availability: "Open to Software Engineering opportunities",
     location: "Coimbatore, Tamil Nadu",
     email: "kanishkkumar54@gmail.com",
@@ -91,7 +91,7 @@ export const portfolio = {
     ],
     facts: [
       { label: "Degree", value: "B.Tech CSE, VIT Chennai" },
-      { label: "CGPA", value: "8.41 / 10" },
+      { label: "Graduation", value: "2027" },
       { label: "Focus", value: "Web, Backend, AI & Cloud" },
       { label: "Location", value: "Coimbatore, Tamil Nadu" },
     ],
