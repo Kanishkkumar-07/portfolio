@@ -59,11 +59,8 @@ export interface LanguageItem {
 }
 
 export const portfolio = {
-  /**
-   * TODO: Set this to your final Vercel domain after deployment
-   * (e.g., "https://kanishkkumar.vercel.app").
-   */
-  siteUrl: "https://kanishk-portfolio.vercel.app",
+  /** Live Vercel production domain used for SEO sitemap and Open Graph URLs. */
+  siteUrl: "https://kanishk-portfolio-brown.vercel.app",
 
   profile: {
     name: "Kanishk Kumar",
