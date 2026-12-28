@@ -113,7 +113,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>{portfolio.profile.email}</span>
-          <span style={{ color: "#BFA181" }}>Web · Backend · AI/RAG · GCP</span>
+          <span style={{ color: "#BFA181" }}>Software · AI · Data Engineering</span>
         </div>
       </div>
     ),

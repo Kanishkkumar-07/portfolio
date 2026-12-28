@@ -65,9 +65,9 @@ export const portfolio = {
   profile: {
     name: "Kanishk Kumar",
     monogram: "KK",
-    headline: "Software Engineer building web backends, AI/RAG systems, and cloud services on GCP.",
+    headline: "Software Engineer building applications, intelligent systems, and data engineering solutions.",
     intro:
-      "Final-year Computer Science Engineering undergraduate at VIT Chennai with internship experience shipping containerised RAG pipelines on GCP and cross-platform React Native applications.",
+      "Computer Science undergraduate at VIT Chennai, with hands-on experience across backend development, RAG systems, cloud platforms, and data engineering.",
     availability: "Open to Software Engineering opportunities",
     location: "Coimbatore, Tamil Nadu",
     email: "kanishkkumar54@gmail.com",
@@ -85,14 +85,14 @@ export const portfolio = {
 
   about: {
     paragraphs: [
-      "I am a final-year Computer Science Engineering undergraduate at Vellore Institute of Technology, Chennai, with a strong interest in building clean, dependable software across web applications, backend systems, applied AI, and cloud platforms.",
-      "I enjoy taking ideas from early architecture through deployment — focusing on thoughtful system design, readable code, and practical engineering trade-offs rather than complexity for its own sake.",
-      "Whether working on retrieval systems, real-time APIs, or polished user interfaces, I care most about reliability, clarity, and measurable impact.",
+      "I'm a Computer Science undergraduate at VIT Chennai who enjoys solving practical problems through software and technology.",
+      "My work spans application development, AI-driven document intelligence, and data engineering — from building backend services and retrieval pipelines to designing ETL workflows and data solutions.",
+      "I value clean architecture, continuous learning, and building solutions that are useful beyond the code itself.",
     ],
     facts: [
       { label: "Degree", value: "B.Tech CSE, VIT Chennai" },
       { label: "Graduation", value: "2027" },
-      { label: "Focus", value: "Web, Backend, AI & Cloud" },
+      { label: "Focus", value: "Software, AI & Data Engineering" },
       { label: "Location", value: "Coimbatore, Tamil Nadu" },
     ],
   },
