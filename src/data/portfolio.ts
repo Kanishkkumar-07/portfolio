@@ -85,15 +85,15 @@ export const portfolio = {
 
   about: {
     paragraphs: [
-      "I am a final-year B.Tech Computer Science Engineering student at Vellore Institute of Technology, Chennai, focused on software engineering across web applications, backend APIs, applied AI/RAG systems, and cloud deployment on GCP.",
-      "Across internships at Cloudside Technologies and Global Integra, I have worked on end-to-end engineering — from document intelligence pipelines backed by Qdrant and FastAPI microservices to role-based React Native mobile interfaces deployed on Android and iOS.",
-      "I enjoy turning prototypes into containerised, observable services using Docker, FastAPI, Next.js, and GCP, paying close attention to retrieval quality, data integrity, and real-time performance.",
+      "I am a final-year Computer Science Engineering undergraduate at Vellore Institute of Technology, Chennai, with a strong interest in building clean, dependable software across web applications, backend systems, applied AI, and cloud platforms.",
+      "I enjoy taking ideas from early architecture through deployment — focusing on thoughtful system design, readable code, and practical engineering trade-offs rather than complexity for its own sake.",
+      "Whether working on retrieval systems, real-time APIs, or polished user interfaces, I care most about reliability, clarity, and measurable impact.",
     ],
     facts: [
       { label: "Degree", value: "B.Tech CSE, VIT Chennai" },
       { label: "CGPA", value: "8.41 / 10" },
-      { label: "Internships", value: "2 (RAG & React Native)" },
-      { label: "Focus", value: "Web, Backend, AI/RAG, GCP" },
+      { label: "Focus", value: "Web, Backend, AI & Cloud" },
+      { label: "Location", value: "Coimbatore, Tamil Nadu" },
     ],
   },
 
@@ -230,59 +230,27 @@ export const portfolio = {
   skills: [
     {
       title: "Languages",
-      items: ["Python", "Java", "C/C++", "JavaScript", "SQL", "R", "HTML", "CSS"],
+      items: ["Python", "Java", "C/C++", "JavaScript", "SQL"],
     },
     {
       title: "Backend & APIs",
-      items: ["FastAPI", "REST APIs", "WebSockets", "Node.js", "Express.js", "Nginx", "Gunicorn"],
+      items: ["FastAPI", "Node.js", "REST APIs", "WebSockets"],
     },
     {
       title: "Frontend & Mobile",
-      items: ["React.js", "Next.js", "React Native", "Expo Router", "Tailwind CSS"],
+      items: ["Next.js", "React", "React Native", "Tailwind CSS"],
     },
     {
       title: "Cloud & DevOps",
-      items: ["Docker", "GCP (Cloud Run, Compute Engine, Artifact Registry)", "Vercel"],
+      items: ["Docker", "Google Cloud (GCP)", "Vercel", "Nginx"],
     },
     {
-      title: "AI, Retrieval & ML",
-      items: [
-        "RAG Pipelines",
-        "Hybrid Search",
-        "Reciprocal Rank Fusion",
-        "Cross-Encoder Reranking",
-        "Prompt Engineering",
-        "Qdrant",
-        "FAISS (HNSW)",
-        "Sentence-BERT",
-        "Gemini Embeddings",
-        "TensorFlow",
-        "OpenCV",
-        "MediaPipe",
-        "Scikit-learn",
-        "XGBoost",
-        "Gaussian Mixture Models",
-        "NLP",
-      ],
+      title: "AI & Machine Learning",
+      items: ["Machine Learning", "RAG & LLMs", "NLP", "Computer Vision", "Vector Databases"],
     },
     {
-      title: "Data Engineering & Analytics",
-      items: [
-        "PySpark",
-        "Delta Lake",
-        "Medallion Architecture",
-        "ETL Pipelines",
-        "Power BI",
-        "Tableau",
-        "Google Analytics",
-        "Excel",
-        "Power Query",
-        "Pandas",
-        "NumPy",
-        "Matplotlib",
-        "Seaborn",
-        "Exploratory Data Analysis",
-      ],
+      title: "Data & Analytics",
+      items: ["Data Engineering", "ETL Pipelines", "PySpark", "Power BI", "Tableau"],
     },
   ] satisfies SkillGroup[],
 

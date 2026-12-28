@@ -51,7 +51,7 @@ export function Hero() {
           <div data-hero-item className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-2.5 text-sm font-medium text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[var(--accent-hover)] dark:text-[#06211e]"
+              className="btn-primary inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-medium"
             >
               View Projects
               <ArrowDownRight className="h-4 w-4" aria-hidden="true" />

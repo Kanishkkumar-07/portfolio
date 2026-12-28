@@ -93,8 +93,15 @@ export function Projects() {
         ref={gridRef}
         className="grid gap-6 md:grid-cols-2"
       >
-        {visibleProjects.map((project) => {
-          const isWide = Boolean(project.featured && activeFilter === "All");
+        {visibleProjects.map((project, index) => {
+          const nonFeaturedCount = visibleProjects.filter(
+            (item) => !(item.featured && activeFilter === "All")
+          ).length;
+          const isTrailingOdd =
+            nonFeaturedCount % 2 === 1 && index === visibleProjects.length - 1;
+          const isWide = Boolean(
+            (project.featured && activeFilter === "All") || isTrailingOdd
+          );
 
           return (
             <article
@@ -156,7 +163,7 @@ export function Projects() {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${project.title} live demo`}
-                        className="inline-flex items-center gap-1 rounded-xl bg-[var(--accent)] px-3 py-1.5 text-xs font-medium text-white transition-colors hover:bg-[var(--accent-hover)] dark:text-[#06211e]"
+                        className="btn-primary inline-flex items-center gap-1 rounded-xl px-3 py-1.5 text-xs font-medium"
                       >
                         Live Demo
                         <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />

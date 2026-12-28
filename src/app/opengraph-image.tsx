@@ -18,8 +18,8 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#0A0C0F",
-          color: "#F2F4F7",
+          backgroundColor: "#1C1C1C",
+          color: "#F4F4F4",
           padding: "68px 76px",
           position: "relative",
           fontFamily: "Georgia, serif",
@@ -34,25 +34,19 @@ export default function OpenGraphImage() {
             width: "100%",
           }}
         >
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: "14px",
-            }}
-          >
+          <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
             <div
               style={{
                 width: "46px",
                 height: "46px",
                 borderRadius: "12px",
-                border: "1.5px solid rgba(45, 212, 191, 0.45)",
+                border: "1.5px solid rgba(191, 161, 129, 0.55)",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
                 fontSize: "20px",
-                color: "#F2F4F7",
-                backgroundColor: "#11161C",
+                color: "#F4F4F4",
+                backgroundColor: "#252422",
               }}
             >
               {portfolio.profile.monogram}
@@ -60,10 +54,10 @@ export default function OpenGraphImage() {
             <span
               style={{
                 fontFamily: "sans-serif",
-                fontSize: "18px",
-                letterSpacing: "0.08em",
+                fontSize: "17px",
+                letterSpacing: "0.14em",
                 textTransform: "uppercase",
-                color: "#2DD4BF",
+                color: "#BFA181",
               }}
             >
               Portfolio
@@ -74,7 +68,7 @@ export default function OpenGraphImage() {
             style={{
               fontFamily: "sans-serif",
               fontSize: "18px",
-              color: "#98A2B3",
+              color: "#D4C5B0",
             }}
           >
             VIT Chennai · B.Tech CSE
@@ -85,10 +79,10 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "20px", maxWidth: "960px" }}>
           <div
             style={{
-              fontSize: "84px",
+              fontSize: "86px",
               lineHeight: 1.05,
               letterSpacing: "-0.02em",
-              color: "#F2F4F7",
+              color: "#F4F4F4",
             }}
           >
             {portfolio.profile.name}
@@ -96,9 +90,9 @@ export default function OpenGraphImage() {
           <div
             style={{
               fontFamily: "sans-serif",
-              fontSize: "30px",
-              lineHeight: 1.38,
-              color: "#98A2B3",
+              fontSize: "29px",
+              lineHeight: 1.4,
+              color: "#D4C5B0",
             }}
           >
             {portfolio.profile.headline}
@@ -111,15 +105,15 @@ export default function OpenGraphImage() {
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            borderTop: "1px solid rgba(242, 244, 247, 0.12)",
+            borderTop: "1px solid rgba(212, 197, 176, 0.2)",
             paddingTop: "26px",
             fontFamily: "sans-serif",
             fontSize: "19px",
-            color: "#D0D5DD",
+            color: "#D4C5B0",
           }}
         >
           <span>{portfolio.profile.email}</span>
-          <span style={{ color: "#2DD4BF" }}>Web · Backend · AI/RAG · GCP</span>
+          <span style={{ color: "#BFA181" }}>Web · Backend · AI/RAG · GCP</span>
         </div>
       </div>
     ),
