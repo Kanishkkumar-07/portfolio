@@ -60,7 +60,7 @@ export interface LanguageItem {
 
 export const portfolio = {
   /** Live Vercel production domain used for SEO sitemap and Open Graph URLs. */
-  siteUrl: "https://kanishk-portfolio-brown.vercel.app",
+  siteUrl: "https://kanishk-portfolio-2307.vercel.app",
 
   profile: {
     name: "Kanishk Kumar",
@@ -233,8 +233,8 @@ export const portfolio = {
       items: ["Python", "Java", "C/C++", "JavaScript", "SQL"],
     },
     {
-      title: "Backend & APIs",
-      items: ["FastAPI", "Node.js", "REST APIs", "WebSockets"],
+      title: "Backend & Databases",
+      items: ["FastAPI", "Node.js", "REST APIs", "WebSockets", "PostgreSQL", "MongoDB"],
     },
     {
       title: "Frontend & Mobile",
