@@ -16,24 +16,24 @@
  */
 
 :root {
-  --bg: #f4f4f4;
-  --bg-elevated: #eae6df;
-  --surface: #fcfbfa;
-  --surface-hover: #f7f4ef;
+  --bg: #f2ece3;
+  --bg-elevated: #e7dfd2;
+  --surface: #f7f2ea;
+  --surface-hover: #efe8dd;
   --ink: #1c1c1c;
   --ink-secondary: #3f3b36;
-  --ink-muted: #666057;
-  --border: rgba(28, 28, 28, 0.1);
-  --border-strong: rgba(28, 28, 28, 0.18);
+  --ink-muted: #665e53;
+  --border: rgba(28, 28, 28, 0.11);
+  --border-strong: rgba(28, 28, 28, 0.19);
   --accent: #8f6f4c;
   --accent-hover: #7a5e3f;
-  --accent-ink: #faf9f7;
-  --accent-soft: rgba(191, 161, 129, 0.16);
-  --accent-border: rgba(143, 111, 76, 0.34);
+  --accent-ink: #f9f6f0;
+  --accent-soft: rgba(191, 161, 129, 0.18);
+  --accent-border: rgba(143, 111, 76, 0.36);
   --beige: #d4c5b0;
-  --header-bg: rgba(244, 244, 244, 0.86);
-  --shadow-card: 0 1px 2px rgba(28, 28, 28, 0.04), 0 10px 28px -18px rgba(28, 28, 28, 0.1);
-  --shadow-card-hover: 0 4px 12px rgba(28, 28, 28, 0.06), 0 20px 44px -18px rgba(28, 28, 28, 0.14);
+  --header-bg: rgba(242, 236, 227, 0.86);
+  --shadow-card: 0 1px 2px rgba(28, 28, 28, 0.04), 0 10px 28px -18px rgba(28, 28, 28, 0.11);
+  --shadow-card-hover: 0 4px 12px rgba(28, 28, 28, 0.06), 0 20px 44px -18px rgba(28, 28, 28, 0.15);
 }
 
 .dark {
